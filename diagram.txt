@@ -1,0 +1,13 @@
+BLE Smartphone Smart Lock
+=========================
+
+   +-----------------+     +-------------------+     +------------------+
+   | BLE phone       | --> |      ESP32        | --> | Servo/relay lock |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
