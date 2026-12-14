@@ -2,11 +2,11 @@
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-orange.svg)](https://www.arduino.cc/)
-[![Level](https://img.shields.io/badge/level-Intermediate-green.svg)](#)
+[![Level](https://img.shields.io/badge/level-Beginner-green.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Phone unlocks via authenticated BLE with rolling codes.
+> ESP32 IoT security project (Arduino/C++): Phone unlocks via authenticated BLE with rolling codes
 
 An **ESP32 IoT security** project focused on ble auth, rolling-code replay defense.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -27,7 +27,7 @@ BLE auth, rolling-code replay defense.
 ```mermaid
 flowchart LR
     A[Input: BLE phone] --> B[Controller: ESP32]
-    B --> C[Output: Servo/relay lock]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ Smart-Lock-BLE/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+BLE Smartphone Smart Lock · ESP32 · ESP32, servo/relay · BLE auth, rolling-code replay defense. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `smart` `lock` `ble`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `ble` `access-control` `authentication` `smart` `lock`
 
 ---
 
